@@ -7,7 +7,7 @@ Intel C++ 2016ではTRIQSがコンパイルできない。
 
 1. 基本的なライブラリの導入 (Python, Boost **1.66**, Eigen3) by MAInstaller
 2. TRIQSライブラリの導入 by MAInstaller
-3. TRIQSアプリ群の導入 (cthyb, DFTTools, hubbard-I). **cthybは未チェック**
+3. TRIQSアプリ群の導入 (cthyb, DFTTools, hubbard-I).
 4. DCoreの導入
 5. ALPSCoreライブラリの導入 by MAInstaller
 6. ALPSCore/CT-HYB + triqs_interfaceの導入
@@ -193,6 +193,17 @@ cmake \
 -DCMAKE_VERBOSE_MAKEFILE=ON \
 -DTRIQS_PATH=$TRIQS_ROOT \
 ~/git/dft_tools
+```
+
+# TRIQS/cthyb
+```
+cmake \
+-DCMAKE_CXX_COMPILER=mpicxx \
+-DCMAKE_VERBOSE_MAKEFILE=ON \
+-DTRIQS_PATH=$TRIQS_ROOT \
+-DHYBRIDISATION_IS_COMPLEX=ON \
+-DLOCAL_HAMILTONIAN_IS_COMPLEX=ON \
+~/git/cthyb
 ```
 
 # DCore
