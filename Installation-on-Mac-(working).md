@@ -1,6 +1,8 @@
 # DCoreのOS X High Sierraへのインストール
 
 ## homebrew + pyenvを使って、Python 2.7とPython 3.xを共存させる。
+以下で説明する"--enable-framework"オプションは、OS Xに標準インストールされているPython 2.7は有効になっていない。
+pyenvを使って、独自に導入する。
 
 一旦、homebrewをアンインストール後、再インストール (cleanな環境で構築したい場合にはどうぞ)
 ```
