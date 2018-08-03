@@ -1,4 +1,4 @@
-# TRIQS + ALPSCore + DCore 一式導入メモ
+# DCoreのOS X High Sierraへのインストール
 
 ## homebrew + pyenvを使って、Python 2.7とPython 3.xを共存させる。
 
