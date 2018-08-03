@@ -15,6 +15,8 @@ brew install pyenv
 
 インストール可能なPythonのバージョンを表示。2.7.x系列の最新版を導入 (2018年6月20日時点では2.7.15)
 ただし、"--enable-framework"オプションを有効にしておく必要あり。
+指定していない場合には、pyenvから当該のPythonのバージョンを削除の後、以下のコマンドで再導入する。
+
 ```
 pyenv install -l
 env PYTHON_CONFIGURE_OPTS="--enable-framework" pyenv install 2.7.15
