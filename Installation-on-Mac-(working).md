@@ -108,3 +108,34 @@ Total Test time (real) =  33.67 sec
 The following tests FAILED:
 	175 - gf_inplace_112 (Failed)
 ```
+
+## TRIQS/DFTToolsの導入
+
+```
+git clone https://github.com/TRIQS/dft_tools.git
+git checkout d005756
+cmake \
+-DCMAKE_CXX_COMPILER=mpicxx \
+-DCMAKE_Fortran_COMPILER=/usr/local/bin/gfortran-8 \
+-DCMAKE_VERBOSE_MAKEFILE=ON \
+-DTRIQS_PATH=$HOME/opt/triqs \
+../dft_tools.src
+make
+make test
+make install
+```
+
+## TRIQS/hubbardIの導入
+
+```
+git clone https://github.com/TRIQS/hubbardI.git hubbardI.src
+cd hubbardI.src
+cmake \
+    -DCMAKE_CXX_COMPILER=mpicxx \
+    -DCMAKE_Fortran_COMPILER=/usr/local/bin/gfortran-8 \
+    -DCMAKE_VERBOSE_MAKEFILE=ON \
+    -DTRIQS_PATH=$HOME/opt/triqs ../hubbardI.src
+make
+make test
+make install
+```
