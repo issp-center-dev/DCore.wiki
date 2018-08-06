@@ -37,13 +37,12 @@ brew install llvm
 brew link --force llvm
 ```
 
-以下のコマンドを実行して、デフォルトのC, C++コンパイラをclangに切り替え。Hi Sierraのデフォルトシャル bashを使っている場合には、
-.zshrcを.bashrcに置き換えてください。
+以下のコマンドを実行して、デフォルトのC, C++コンパイラをclangに切り替え。
 ```
-echo 'export PATH="/usr/local/opt/llvm/bin:$PATH"' >> ~/.zshrc
-echo 'export CC=clang' >> ~/.zshrc
-echo 'export CXX=clang++' >> ~/.zshrc
-source ~/.zshrc
+echo 'export PATH="/usr/local/opt/llvm/bin:$PATH"' >> ~/.bash_profile
+echo 'export CC=clang' >> ~/.bash_profile
+echo 'export CXX=clang++' >> ~/.bash_profile
+source ~/.bash_profile
 ```
 この結果、clang++は/usr/local/opt/llvm/bin/clang++が優先される。
 
