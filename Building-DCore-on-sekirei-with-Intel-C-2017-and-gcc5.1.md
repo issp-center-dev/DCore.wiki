@@ -12,6 +12,13 @@ Intel C++ 2016ではTRIQSがコンパイルできない。
 5. ALPSCoreライブラリの導入 by MAInstaller
 6. ALPSCore/CT-HYB + triqs_interfaceの導入
 
+```
+source /home/issp/materiapps/tool/env-cxx1y.sh
+```
+
+とすると必要なツール・ライブラリへのパスがとおる。
+[TRIQS のインストール](#TRIQSのインストール) に進んで良い。
+
 インストール後は以下のように環境変数がなっているはず。
 ```
 source /home/issp/materiapps/tool/env.d/cmakevars.sh
